@@ -23,12 +23,12 @@ On Linux, Ansible uses privilege escalation to install build dependencies and Em
 ansible-playbook -i localhost, -c local playbook.yml
 ```
 
-The playbook installs Emacs 30.1 by default, configured Emacs Lisp packages, the files under `files/`, and the Ruby and Python yasnippet snippets. Override defaults with extra variables or environment variables:
+The playbook installs Emacs 31.1 by default, configured Emacs Lisp packages, the files under `files/`, and the Ruby and Python yasnippet snippets. Override defaults with extra variables or environment variables:
 
 ```bash
-VERSION=30.1 ansible-playbook -i localhost, -c local playbook.yml -K
+VERSION=31.1 ansible-playbook -i localhost, -c local playbook.yml -K
 ansible-playbook -i localhost, -c local playbook.yml -K \
-  -e 'emacs_version=30.1 emacs_packages=[] emacs_put_snippets=false'
+  -e 'emacs_version=31.1 emacs_packages=[] emacs_put_snippets=false'
 ```
 
 Use `--check --diff` to preview supported changes.

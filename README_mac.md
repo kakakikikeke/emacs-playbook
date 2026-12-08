@@ -22,7 +22,7 @@ The default Emacs Lisp package list, version, and snippet installation can be ov
 
 ```bash
 ansible-playbook -i localhost, -c local playbook.yml \
-  -e 'emacs_version=30.1 emacs_packages=[] emacs_put_snippets=false'
+  -e 'emacs_version=31.1 emacs_packages=[] emacs_put_snippets=false'
 ```
 
 Run `ansible-playbook --syntax-check -i localhost, playbook.yml` to validate the playbook without applying changes.
